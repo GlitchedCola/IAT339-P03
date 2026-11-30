@@ -58,7 +58,7 @@ code {
 */
 
 .intext-link {
-  color: rgb(81, 255, 0);;
+  color: rgb(81, 255, 0);
 }
 
 .intext-link:hover,
@@ -186,7 +186,7 @@ li {
   COMBINED ELEMENTS -------------------
 */
 
-.nav-main{
+.nav-main {
   display: flex;
   justify-content: right;
   min-width: 100%;
@@ -201,16 +201,11 @@ li {
   OTHER / WEBSITE ELEMENTS -------------------
 */
 
-
-
 footer {
   min-width: 99%;
-  position: absolute;
-  bottom: -55vh;
   display: flex;
-  flex-direction: row;
   justify-content: right;
-  margin-bottom: 0;
+  margin-top: 5vh;
   align-self: flex-end;
 }
 
@@ -227,9 +222,9 @@ footer {
   filter: drop-shadow(0 0 0.625rem rgb(81, 255, 0));
 }
 
-
 .page-title {
   display: flex;
+  flex-direction: column;
   justify-content: center;
   align-items: center;
 }
@@ -239,6 +234,23 @@ footer {
   flex-direction: column;
   justify-content: center;
   align-items: center;
+}
+
+.page-artifacts {
+  margin: 0 5vw 0 5vw;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.process-img {
+  width: 25vw;
+  height: 35vh;
+}
+
+.process-img-main {
+  width: 40vw;
+  height: 50vh;
 }
 
 .project-links {
@@ -259,11 +271,6 @@ footer {
   height: 45vh;
 }
 
-.process-img {
-  width: 50vw;
-  height: 50vh;
-}
-
 @media (min-width: 1400px) {
   .nav-main {
     margin-bottom: 3%;
@@ -281,7 +288,6 @@ footer {
     margin-bottom: 0.3em;
     min-width: 30%;
   }
-
 }
 
 #citations-list {
