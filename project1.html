@@ -1,57 +1,74 @@
 <!doctype html>
 <html lang="en-CA">
-    <head>
-        <meta charset="utf-8">
-        <title>Shooter Game</title>
-        <link href="css/main.css" rel="stylesheet">
-    </head>
 
-    <body>
-        <header>
-            <nav class="nav-main qurova-text">        
-                <a href="index.html" class="button-nav">Home</a>
-                <a href="previous-work.html" class="button-nav">Projects</a>
-            </nav>
-        </header>
+<head>
+    <meta charset="utf-8">
+    <title>Shooter Game</title>
+    <link href="css/main.css" rel="stylesheet">
+</head>
 
-        <section class="page-title">
-            <h1>Shooter Game</h1>
-        </section>
-        
+<body>
+    <header>
+        <nav class="nav-main qurova-text">
+            <a href="index.html" class="button-nav">Home</a>
+            <a href="previous-work.html" class="button-nav">Projects</a>
+        </nav>
+    </header>
 
-        <section class="page-content">
-            <h2>Overview</h2>
-            <p>
-                This is a top-down shooter game. This is a solo project for IAT 167: Digital Games: Genre, Structure, Programming and Play, where the objective was to create a basic shooter. While the core gameplay (e.g. shooting enemies while moving around to avoid touching them) was predetermined, I designed extra features such as power-ups, multiple waves, and different enemy types. I made the game in JavaScript on p5.js.
-            </p>
-        </section>
+    <section class="page-title">
+        <h1>Shooter Game</h1>
+        <img class="process-img-main" src="img\PA1.png" alt="Screenshot of a game showing various characters" />
+    </section>
 
-        <section class="page-content">
-            <h2>Challenges/Problems</h2>
-            <p>
-                One challenge that I encountered was that I had to find a way to make the game difficult in a way that was not lazy/relied on cheap solutions (e.g. spawning a bunch of basic enemies, giving the boss a large amount of health) and that would be fun for the player. My solution to do this was to implement different enemy types which would begin to spawn as the player progressed through the game.
-            </p>
-            <p>
-                Another problem I faced was that when I gave certain enemies the ability to shoot projectiles, their projectiles would hit other enemies and damage them. In order to solve this, I separated their projectiles into a separate subclass and made it so that only player projectiles damage enemies.
-            </p>
-        </section>
+    <section class="page-content">
+        <h2>Overview</h2>
+        <p>
+            This is a top-down shooter game. This is a solo project for IAT 167: Digital Games: Genre, Structure,
+            Programming and Play, where the objective was to create a basic shooter. While the core gameplay (e.g.
+            shooting enemies while moving around to avoid touching them) was predetermined, I designed extra features
+            such as power-ups, multiple waves, and different enemy types. I made the game in JavaScript on p5.js.
+        </p>
+    </section>
 
-        <section class="page-content">
-            <h2>Conclusion</h2>
-            <p>
-                Through this project, I gained experience designing shooter games, a genre that I had experience with as a player but not as a designer. I also learned how to add difficulty to a game while also providing a fun experience for the player. In terms of game development, I gained experience developing games with JavaScript and troubleshooting bugs/poorly-implemented features.
-            </p>
-        </section>
+    <section class="page-content">
+        <h2>Challenges/Problems</h2>
+        <p>
+            One challenge that I encountered was that I had to find a way to make the game difficult in a way that was
+            not lazy/relied on cheap solutions (e.g. spawning a bunch of basic enemies, giving the boss a large amount
+            of health) and that would be fun for the player. My solution to do this was to implement different enemy
+            types which would begin to spawn as the player progressed through the game.
+        </p>
+        <p>
+            Another problem I faced was that when I gave certain enemies the ability to shoot projectiles, their
+            projectiles would hit other enemies and damage them. In order to solve this, I separated their projectiles
+            into a separate subclass and made it so that only player projectiles damage enemies.
+        </p>
+    </section>
 
-        <section class="page-artifact">
-            <img class="process-img" src="img\PA1.png" alt="Screenshot of a game showing various characters"/>
-        </section>
+    <section class="page-content">
+        <h2>Conclusion</h2>
+        <p>
+            Through this project, I gained experience designing shooter games, a genre that I had experience with as a
+            player but not as a designer. I also learned how to add difficulty to a game while also providing a fun
+            experience for the player. In terms of game development, I gained experience developing games with
+            JavaScript and troubleshooting bugs/poorly-implemented features.
+        </p>
+    </section>
 
-    </body>
+    <section class="page-artifacts">
+        <img class="process-img" src="img\SGBoss.png"
+            alt="Screenshot of a smaller character next to a larger character" />
+        <img class="process-img" src="img\SGEnd.png"
+            alt="Screenshot of a character along with the phrases 'You Win!' and 'You have vanquished Voxius. He haunts this land no more.'" />
+        <img class="process-img" src="img\SGGameplay.png"
+            alt="Screenshot of a various characters. One of them is producing magenta projectiles" />
+    </section>
 
     <footer>
         <a href="https://github.com/GlitchedCola/IAT339-P03" class="footer-item">Github</a>
         <a href="citations.html" class="footer-item">Citations</a>
         <a href="guide.html" class="footer-item">Style Guide</a>
     </footer>
+</body>
+
 </html>
