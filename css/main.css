@@ -77,7 +77,7 @@ code {
   transition-property: all;
   transition-duration: 0.5s;
   margin-right: 1rem;
-  filter: drop-shadow(0 0 0.125rem white);
+  filter: drop-shadow(0 0 0.0625rem white);
 }
 
 .button-nav:hover,
@@ -85,55 +85,6 @@ code {
   border-bottom: 0.2rem solid rgb(81, 255, 0);
   color: rgb(81, 255, 0);
   filter: drop-shadow(0 0 0.625rem rgb(81, 255, 0));
-}
-
-/*Styling for "submit" and "reset" taken from styling for "btn" from https://learn.shayhowe.com/html-css/building-forms/ */
-input[type="submit"] {
-  background: rgb(58, 182, 0);
-  border: 0;
-  border-radius: 0.5rem;
-  color: #fff;
-  cursor: pointer;
-  font-weight: bold;
-  padding: 0.5rem 1rem;
-}
-
-input[type="reset"] {
-  background: red;
-  border: 0;
-  border-radius: 0.5rem;
-  color: #fff;
-  cursor: pointer;
-  font-weight: bold;
-  padding: 0.5rem 1rem;
-}
-
-/* idea to put it all under one umbrella is from https://learn.shayhowe.com/html-css/building-forms/*/
-.text-input {
-  max-width: 20em;
-  padding: 0.1em;
-  border-radius: 0.5rem;
-}
-
-label {
-  color: white;
-}
-
-.text-input-box {
-  background: white;
-  color: black;
-  border-radius: 0.5rem;
-  border-style: solid;
-}
-
-.text-input-box:hover,
-.text-input-box:focus {
-  background: rgb(184, 184, 184);
-}
-
-.radio-buttons {
-  display: flex;
-  flex-direction: column;
 }
 
 .image-link {
