@@ -17,51 +17,76 @@
 
     <section class="page-title">
         <h1>Orc Hunter</h1>
-        <img class="process-img-main" src="img\PA1.png" alt="Screenshot of a game showing various characters" />
+        <figure>
+            <img class="process-img-main" src="img/PA1.png" alt="Screenshot of a game showing various characters">
+        </figure>
     </section>
 
     <section class="page-content">
         <h2>Overview</h2>
-        <p>
-            This is a top-down shooter game. This is a solo project for IAT 167: Digital Games: Genre, Structure,
-            Programming and Play, where the objective was to create a basic shooter. While the core gameplay (e.g.
-            shooting enemies while moving around to avoid touching them) was predetermined, I designed extra features
-            such as power-ups, multiple waves, and different enemy types. I made the game in JavaScript on p5.js.
+        <p class="process-text">
+            This is a top-down shooter game I made for IAT 167: Digital Games: Genre, Structure, Programming and Play. 
+            It was an individual assignment, so I was the sole designer and developer. The objective of the project was 
+            to create a basic, top-down shooter. I made the game in JavaScript using p5.js.
+        </p>
+    </section>
+
+    <section class="page-content">
+        <h2>Process</h2>
+        <div class="process-mixed">
+            <p>
+                I started by looking at the project requirements (i.e make a shooter using p5.js). There was not much freedom 
+                when it came to the core gameplay (e.g., shooting enemies while moving around to avoid touching them) as it was 
+                predetermined. As a result, most of my design work consisted of designing gameplay components (e.g., power-ups, enemies)
+            </p>
+            <figure>
+                <img class="process-img" src="img/SG-Concept.jpg" alt="Concept sketch of gameplay">
+                <figcaption>Concept sketch</figcaption>
+            </figure>
+        </div>
+        <div class="process-mixed"> 
+            <p>
+                Next, I programmed the first version of the game. When playtesting this version, I found the gameplay quite bland as it 
+                lacked difficulty. In order to remedy this, I expanded on the gameplay by adding multiple waves of enemies and different enemy types. This was done to achieve 
+                the ideal balance between skill and challenge so that the player can reach a flow state.
+            </p>
+            <figure>
+                <!--Image taken from here: https://thisemotionallife.org/blogs/flow/-->
+                <img class="process-img" src="img/SG-Flow.jpg" alt="Diagram showing the area of balance between challenge and skill.">
+                <figcaption>Diagram showing how the Flow State is achieved</figcaption>
+            </figure>
+        </div>
+        <p class="process-text">
+            Finally, I began the bug-fixing process. This was process consisted of playtesting, finding bugs, 
+            then trying to eliminate them. I repeated this process multiple times until I had fixed all the bugs that I could find.
         </p>
     </section>
 
     <section class="page-content">
         <h2>Challenges/Problems</h2>
-        <p>
-            One challenge that I encountered was that I had to find a way to make the game difficult in a way that was
-            not lazy/relied on cheap solutions (e.g. spawning a bunch of basic enemies, giving the boss a large amount
+        <p class="process-text">
+            One challenge that I encountered was that I had to find a way to make the game difficult without relying on cheap solutions (e.g., spawning a bunch of basic enemies, giving the boss a large amount
             of health) and that would be fun for the player. My solution to do this was to implement different enemy
-            types which would begin to spawn as the player progressed through the game.
+            types that gradually spawn as the player progressed through the game.
         </p>
-        <p>
+        <p class="process-text">
             Another problem I faced was that when I gave certain enemies the ability to shoot projectiles, their
-            projectiles would hit other enemies and damage them. In order to solve this, I separated their projectiles
-            into a separate subclass and made it so that only player projectiles damage enemies.
+            projectiles would hit other enemies and damage them. In order to solve this, I moved enemy projectiles
+            into a separate subclass so that only player projectiles could damage enemies.
         </p>
     </section>
 
     <section class="page-content">
         <h2>Conclusion</h2>
-        <p>
-            Through this project, I gained experience designing shooter games, a genre that I had experience with as a
-            player but not as a designer. I also learned how to add difficulty to a game while also providing a fun
-            experience for the player. In terms of game development, I gained experience developing games with
-            JavaScript and troubleshooting bugs/poorly-implemented features.
+        <p class="process-text">
+            In the end, the game was playable and I was satisfied with the final version considering that this was my 
+            first time making a game using p5.js. If I were to redo this project, I would add more mechanics to the boss 
+            (e.g., multiple states/phases) and add more waves. Through this project, I gained experience designing shooter 
+            games, a genre that I had experience with as a player but not as a designer. I also learned how to add difficulty 
+            to a game while also providing a fun experience for the player. In terms of game development, I gained experience 
+            developing games in JavaScript and troubleshooting bugs and poorly implemented features.
         </p>
-    </section>
-
-    <section class="page-artifacts">
-        <img class="process-img" src="img\SGBoss.png"
-            alt="Screenshot of a smaller character next to a larger character" />
-        <img class="process-img" src="img\SGEnd.png"
-            alt="Screenshot of a character along with the phrases 'You Win!' and 'You have vanquished Voxius. He haunts this land no more.'" />
-        <img class="process-img" src="img\SGGameplay.png"
-            alt="Screenshot of a various characters. One of them is producing magenta projectiles" />
+        <img class="process-img" src="img/SG-Example.gif" alt="looping animation showing gameplay where a character shoots projectiles at other characters">
     </section>
 
     <footer>
