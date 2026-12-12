@@ -17,46 +17,86 @@
 
     <section class="page-title">
         <h1>Edwin's Adventure</h1>
-        <img class="process-img-main" src="img\PA2.png"
-            alt="Screenshot of a game showing a frog, along with some characters on floating platforms" />
+        <figure>
+            <img class="process-img-main" src="img/PA2.png"
+            alt="Screenshot of a game showing a frog, along with some characters on floating platforms">
+        </figure>
+       
 
     </section>
 
 
     <section class="page-content">
         <h2>Overview</h2>
-        <p>
-            This is a platformer game. It was a solo project for IAT 167: Digital Games: Genre, Structure, Programming
-            and Play. The objective of this project was to create a platformer game. The only requirement was that the
-            game needed to be a platformer, so the core gameplay (moving around the map to rescue NPCs and collect
-            treasures) was my own design. I also designed the additional gameplay concepts (e.g. constantly respawning
-            enemies, platforms that are only usable after using a specific power-up). In terms of development, I made a
-            UML diagram to map out the classes I needed to implement, and I made the game in JavaScript on p5.js.
+        <p class="process-text">
+            This is a platformer game I made for IAT 167: Digital Games: Genre, Structure, Programming and Play. This was 
+            an individual assignment, so I was the sole gameplay designer and developer. The objective of this project was to create 
+            either a tile-based game or a platformer. The game was made in JavaScript using p5.js, and each option had its own requirements (e.g., platformer must have a 
+            moving/scrolling background).
         </p>
-        <img class="process-img" src="img\PG-UML.png" alt="UML diagram showing classes and subclasses" />
+    </section>
+
+    <section class="page-content">
+        <h2>Process</h2>
+        <div class="process-mixed">
+            <p>
+                First, I looked at the constraints of the project (e.g., having to use p5.js/JavaScript, has to be a platformer or tile-based game), and based on those constraints, I came up with a basic game concept that I could expand upon. My concept was a platformer where the player needs to go around the map collecting treasure and villagers.
+            </p>
+            <figure>
+                <img class="process-img" src="img/PGConcept.jpg" alt="Concept sketch of gameplay">
+                <figcaption>Concept sketch</figcaption>
+            </figure>
+        </div>
+        <div class="process-mixed">
+            <p>
+                Next, I expanded on my concept by adding difficulty. I did so by adding enemies and “unlockable” platforms, which were unusable until the player found a “key” to temporarily make them usable. The enemies provided a form of challenge, while the platforms encouraged the players to explore the map. 
+            </p>
+            <figure>
+                <img class="process-img" src="img/PGPlatformConcept.jpg" alt="Concept sketch of an unlockable platform, showing that it is unusable until a collectible key is used.">
+                <figcaption>Concept sketch of unlockable platform</figcaption>
+            </figure>
+        </div>
+        <div class="process-mixed">
+            <p>
+                Next, I began the development portion of the project by creating a Unified Modelling Language (UML) diagram, where I mapped out every class and subclass that I needed to implement, along with their respective variables. 
+            </p>
+            <figure>
+                <img class="process-img" src="img/PG-UML.png" alt="UML diagram showing classes and subclasses">
+                <figcaption>UML Diagram</figcaption>
+            </figure>
+            
+        </div>
+        <p class="process-text">
+            Finally, I programmed the game using JavaScript. This was a long process where I added each element one by one, which involved a lot of iteration and testing. Sometimes the addition of one element would affect another element, while other times my code did not work as expected so I would have to modify it.
+        </p>
     </section>
 
     <section class="page-content">
         <h2>Challenges/Problems</h2>
-        <p>
+        <p class="process-text">
             The main challenge with this project was having to adjust the complexity/scope of the gameplay. While p5.js
             is easy to work with and the programs made with it can run on any browser, eliminating the need for
-            downloads, it is not very powerful, making it difficult to add more complex features (e.g. multiple levels).
+            downloads, it is not very powerful, making it difficult to add more complex features (e.g., multiple levels).
             In order to solve this, I had to adapt my original game concept to fit the capabilities of p5.js. This meant
-            having to go from multiple levels to a single level and adding respawning enemies to maintain the
-            difficulty.
+            having to scrap certain enemies and items.
         </p>
-        <img class="process-img" src="img\PGScrappedConcepts.jpg"
-            alt="Concept art of a scrapped enemy and a scrapped potion" />
+        <figure>
+            <img class="process-img" src="img/PGScrappedConcepts.jpg" alt="Concept art of a scrapped enemy and a scrapped potion">
+            <figcaption>Concept sketch of the Stalker (scrapped enemy) and the bounce potion (scrapped item)</figcaption>
+        </figure>
     </section>
 
     <section class="page-content">
         <h2>Conclusion</h2>
-        <p>
-            In terms of game design, I learned how to design platformer games and add multi-state elements (e.g.
-            unlockable platforms). In terms of game development, I learned how to implement collision when working with
-            sprites, which do not always have conventional shapes.
+        <p class="process-text">
+            The final version of the game was playable and it met my expectations, even after scrapping the previously mentioned 
+            elements. If I were to redo this project without any restrictions, I would use a platform that allows for more 
+            complexity and I would add the features that I had to scrap. In terms of game design, I learned how to design 
+            platformer games. In terms of game development, I learned how to implement multi-state elements (e.g., unlockable 
+            platforms) and collision detection when working with sprites with unconventional shapes. I also 
+            learned how to create and use UML diagrams to plan and organize my code.
         </p>
+        <img class="process-img" src="img/PG-Example.gif" alt="looping animation showing gameplay where a character shoots projectiles at other characters">
     </section>
 
     <footer>
@@ -66,7 +106,5 @@
     </footer>
 
 </body>
-
-
 
 </html>
