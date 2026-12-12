@@ -7,7 +7,9 @@
 .color-reference {
   color: rgb(81, 255, 0);
   color: #00ffaa;
+  color: #00D4FF;
   color: rgb(33, 39, 51);
+  color: #A3B8B0;
 }
 
 @font-face {
@@ -41,15 +43,19 @@ section {
 
 .img-inspo {
   max-width: 75vh;
-  max-height: auto;
+  width: 100%;
+  height: auto;
   margin-bottom: 2.5rem;
 }
 
 .square {
   width: 12.5rem;
-  height: 12.5rem;
+  aspect-ratio: 4/4;
   margin-right: 0.5rem;
   margin-bottom: 1rem;
+  border-style: solid;
+  border-width: 0.1rem;
+  border-color: red;
 }
 
 #color-palette {
@@ -59,27 +65,21 @@ section {
 
 #color-palette .square:nth-of-type(1) {
   background-color: rgb(33, 39, 51);
-  border-style: solid;
-  border-width: 0.1rem;
-  border-color: red;
 }
 #color-palette .square:nth-of-type(2) {
   background-color: rgb(81, 255, 0);
-  border-style: solid;
-  border-width: 0.1rem;
-  border-color: red;
 }
 #color-palette .square:nth-of-type(3) {
   background-color: #00ffaa;
-  border-style: solid;
-  border-width: 0.1rem;
-  border-color: red;
 }
 #color-palette .square:nth-of-type(4) {
+  background-color: #00D4FF;
+}
+#color-palette .square:nth-of-type(5) {
   background-color: white;
-  border-style: solid;
-  border-width: 0.1rem;
-  border-color: red;
+}
+#color-palette .square:nth-of-type(6) {
+  background-color: #A3B8B0;
 }
 
 .element {
@@ -96,12 +96,21 @@ code {
   display: block;
 }
 
+figure {
+  width:min-content;
+}
+
+figcaption {
+  color: #A3B8B0;
+  text-align: center;
+}
+
 /* 
   INTERACTIVE ELEMENTS -------------------
 */
 
 .intext-link {
-  color: rgb(81, 255, 0);
+  color: #00D4FF;
 }
 
 .intext-link:hover,
@@ -162,7 +171,7 @@ p {
   color: white;
   margin-top: 0;
   /* from lecture */
-  max-width: 75%;
+  width: auto;
   font-size: large;
   /* highlighted to show width */
 }
@@ -182,6 +191,7 @@ li {
 */
 
 .nav-main {
+  border-bottom: 0.2rem solid #00ffaa;
   display: flex;
   justify-content: center;
   min-width: 100%;
@@ -229,27 +239,35 @@ footer {
   flex-direction: column;
   justify-content: center;
   align-items: center;
+  margin: auto;
+  max-width: 75vw;
 }
 
-.page-artifacts {
-  margin: 0 5vw 0 5vw;
+.process-mixed {
   display: flex;
   flex-direction: row;
-  justify-content: space-between;
+  align-items: center;
+  text-align: justify;
+  gap: 10vw;
+  margin-bottom: 5vh;
+}
+
+.process-text {
+  margin-bottom: 5vh;
 }
 
 .process-img {
   max-width: 25vw;
-  max-height: 35vh;
+  object-fit: cover;
 }
 
 .process-img-main {
   max-width: 40vw;
-  max-height: 50vh;
+  object-fit: cover;
 }
 
 .project-links {
-  margin: 10vh 12.5vw 0 12.5vw;
+  gap: 10vw;
   display: flex;
   flex-direction: row;
   justify-content: space-between;
@@ -261,9 +279,16 @@ footer {
   align-items: center;
 }
 
+.project-thumbnail p {
+  font-size: 1.35rem;
+}
+
 .project-thumbnail-img {
-  width: 35vw;
-  height: 45vh;
+  width: 30vw;
+  /*Learned about object-fit here: https://www.w3schools.com/css/css3_object-fit.asp*/
+  object-fit: cover;
+  /*Learned about aspect-ratio here: https://www.w3schools.com/cssref/css_pr_aspect-ratio.php*/
+  aspect-ratio: 4/3;
 }
 
 @media (min-width: 1400px) {
@@ -282,6 +307,43 @@ footer {
     border-radius: 0.5rem;
     margin-bottom: 0.3em;
     min-width: 30%;
+  }
+
+  .project-links {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2.5vw;
+  }
+
+  .process-mixed {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    text-align: justify;
+    gap: 2.5vw;
+    margin-bottom: 5vh;
+    width: auto;
+  }
+
+  figure {
+    width: 100%;
+    max-width: 28rem;
+    align-self: center;
+    margin: 0;
+    text-align: center;
+  }
+
+  .process-img {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  .process-img-main {
+    max-width: 100%;
+    height: auto;
   }
 }
 
